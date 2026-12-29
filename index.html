@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11152b">
+  <title>AI 灵感工坊 · 让想法发生</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-mark">✦</span><span><b>灵感工坊</b><small>IDEA STUDIO</small></span>
+      </a>
+      <div class="side-label">工作空间</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="home"><span>⌂</span> 工作台</button>
+        <button class="nav-item" data-page="chat"><span>✧</span> AI 智能对话</button>
+        <button class="nav-item" data-page="ideas"><span>✳</span> 灵感生成器</button>
+        <button class="nav-item" data-page="writing"><span>▤</span> 文案助手</button>
+        <button class="nav-item" data-page="planner"><span>◷</span> 生活规划</button>
+        <button class="nav-item" data-page="quiz"><span>◎</span> 趣味测试</button>
+        <button class="nav-item" data-page="library"><span>▣</span> 我的创作</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-card"><span class="pulse"></span><div><b>本地体验模式</b><small>无需 API · 数据保存在本机</small></div></div>
+        <div class="profile"><div class="avatar">I</div><div><b>灵感探索者</b><small>创意工作空间</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="打开菜单">☰</button>
+        <div class="crumb"><span>灵感工坊</span><i>/</i><b id="pageCrumb">工作台</b></div>
+        <div class="top-actions"><span class="local-pill"><span class="pulse"></span> 本地模式</span><button class="icon-btn" id="themeBtn" title="切换主题">☼</button></div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="spark">✦</span> YOUR CREATIVE SPACE</div>
+            <h1>让每一个想法，<br><em>都有发生的可能。</em></h1>
+            <p>从一个小小的灵感开始。写点东西、规划生活，或者探索一个全新的方向。</p>
+            <button class="primary-btn" data-go="ideas">开始创造 <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orb-core">✦</div><div class="float-card card-a">✍️ <span>灵感记录</span></div>
+            <div class="float-card card-b">✧ <span>创意正在生长</span></div><div class="tiny-star star-a">✦</div><div class="tiny-star star-b">✧</div>
+          </div>
+          <div class="hero-foot"><span>01 / CREATE</span><span>IDEAS BECOME REAL</span></div>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">QUICK ACCESS</div><h2>今天想做点什么？</h2></div><span class="muted">选择一个工具，马上开始</span></div>
+        <div class="tool-grid">
+          <button class="tool-card lavender" data-go="chat"><span class="tool-icon">✧</span><span class="tool-tag">01 / CHAT</span><b>智能对话</b><small>和灵感助手聊聊你的想法</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card peach" data-go="ideas"><span class="tool-icon">✳</span><span class="tool-tag">02 / IDEAS</span><b>灵感生成</b><small>让创意从关键词中生长</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card mint" data-go="writing"><span class="tool-icon">▤</span><span class="tool-tag">03 / WRITE</span><b>文案助手</b><small>快速组织表达，写出好内容</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card blue" data-go="planner"><span class="tool-icon">◷</span><span class="tool-tag">04 / PLAN</span><b>生活规划</b><small>把目标拆解成可执行的步骤</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="bottom-grid">
+          <div class="panel welcome-panel"><div class="panel-top"><div><div class="eyebrow">A LITTLE REMINDER</div><h3>灵感不必完美，<br>开始就很了不起。</h3></div><span class="quote-mark">“</span></div><p>把脑海里的念头写下来，下一步自然会慢慢清晰。</p></div>
+          <div class="panel stats-panel"><div class="eyebrow">YOUR STUDIO</div><div class="stats"><div><b id="statWorks">0</b><small>已保存作品</small></div><div><b id="statPlans">0</b><small>规划任务</small></div><div><b>6</b><small>创意工具</small></div></div><div class="progress-line"><span></span></div><small class="muted">你的创作记录保存在当前浏览器</small></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-chat">
+        <div class="page-intro"><div class="eyebrow">01 / CONVERSATION</div><h1>AI 智能对话</h1><p>把问题说出来，整理思路、获得启发。当前为本地演示模式。</p></div>
+        <div class="chat-layout panel">
+          <div class="chat-head"><div class="assistant-avatar">✦</div><div><b>灵感伙伴</b><small><span class="pulse"></span> 本地知识库 · 即时回应</small></div><button class="subtle-btn push" id="clearChat">清空对话</button></div>
+          <div class="chat-messages" id="chatMessages"><div class="message assistant"><div class="mini-avatar">✦</div><div class="bubble"><b>你好，欢迎来到灵感工坊！</b><p>我可以帮你梳理想法、提供写作思路、制定简单计划。你现在最想解决什么问题？</p></div></div></div>
+          <div class="suggestions"><button class="suggestion">帮我想几个短视频选题</button><button class="suggestion">如何提高学习效率？</button><button class="suggestion">给我一些周末活动建议</button></div>
+          <form class="chat-input" id="chatForm"><input id="chatInput" placeholder="输入你的问题，按 Enter 发送..." autocomplete="off"><button class="send-btn" aria-label="发送">↑</button></form>
+          <div class="disclaimer">演示说明：回答由本地规则与示例知识库生成，并非在线大模型实时推理。</div>
+        </div>
+      </section>
+
+      <section class="page" id="page-ideas">
+        <div class="page-intro"><div class="eyebrow">02 / IDEA GENERATOR</div><h1>灵感生成器</h1><p>给一个关键词，打开更多可能性。把模糊想法变成可尝试的方向。</p></div>
+        <div class="two-col">
+          <div class="panel form-panel"><div class="panel-title"><span class="number">01</span><div><h3>描述你的灵感主题</h3><small>几个词也可以，越具体越容易得到好点子</small></div></div>
+            <label>关键词 / 主题</label><textarea id="ideaTopic" rows="4" placeholder="例如：大学生、周末、低成本、有趣的社交活动"></textarea>
+            <label>创意类型</label><div class="choice-grid" id="ideaTypes"><button class="choice active" data-type="content">内容选题</button><button class="choice" data-type="activity">活动策划</button><button class="choice" data-type="business">创业点子</button><button class="choice" data-type="learning">学习方法</button></div>
+            <label>创意数量 <span class="muted" id="ideaCountLabel">4 个</span></label><input type="range" id="ideaCount" min="3" max="8" value="4">
+            <button class="primary-btn full" id="generateIdeas">生成灵感 <span>✦</span></button>
+          </div>
+          <div class="panel result-panel"><div class="result-head"><div><div class="eyebrow">YOUR IDEAS</div><h3>灵感清单</h3></div><button class="subtle-btn" id="saveIdeas">保存全部</button></div><div id="ideaResults" class="idea-results empty-state"><div class="empty-icon">✳</div><b>你的下一份灵感，正在等待被发现</b><p>输入主题并点击“生成灵感”</p></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-writing">
+        <div class="page-intro"><div class="eyebrow">03 / WRITING STUDIO</div><h1>文案助手</h1><p>选择场景、补充关键信息，快速整理出一份可继续修改的文案初稿。</p></div>
+        <div class="two-col writing-cols">
+          <div class="panel form-panel"><div class="panel-title"><span class="number">02</span><div><h3>创建一份文案</h3><small>先搭好结构，再打磨你的表达</small></div></div>
+            <label>文案场景</label><select id="writingType"><option value="朋友圈">朋友圈分享</option><option value="活动宣传">活动宣传</option><option value="演讲开场">演讲开场</option><option value="申请说明">申请说明</option><option value="产品介绍">产品介绍</option><option value="学习总结">学习总结</option></select>
+            <label>主题 / 核心内容</label><textarea id="writingTopic" rows="3" placeholder="例如：校园旧物交换活动，倡导环保和资源循环"></textarea>
+            <label>表达风格</label><div class="choice-grid" id="writingStyles"><button class="choice active" data-style="自然真诚">自然真诚</button><button class="choice" data-style="活泼有趣">活泼有趣</button><button class="choice" data-style="正式专业">正式专业</button><button class="choice" data-style="温暖治愈">温暖治愈</button></div>
+            <button class="primary-btn full" id="makeWriting">生成文案 <span>↗</span></button>
+          </div>
+          <div class="panel output-panel"><div class="result-head"><div><div class="eyebrow">DRAFT CANVAS</div><h3>文案草稿</h3></div><button class="subtle-btn" id="copyWriting">复制文本</button></div><textarea id="writingOutput" class="writing-output" placeholder="生成的文案会显示在这里，你可以直接编辑……"></textarea><div class="output-foot"><span class="muted" id="wordCount">0 字</span><button class="text-btn" id="saveWriting">保存到我的创作 →</button></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-planner">
+        <div class="page-intro"><div class="eyebrow">04 / LIFE PLANNER</div><h1>生活规划</h1><p>把大目标拆成小步骤。完成一项，就离想要的生活更近一点。</p></div>
+        <div class="planner-grid">
+          <div class="panel form-panel"><div class="panel-title"><span class="number">03</span><div><h3>添加一个目标</h3><small>给自己一个清晰、可执行的下一步</small></div></div>
+            <label>目标名称</label><input id="taskTitle" placeholder="例如：完成课程设计初稿">
+            <label>计划日期</label><input type="date" id="taskDate">
+            <label>优先级</label><select id="taskPriority"><option value="普通">普通</option><option value="重要">重要</option><option value="紧急">紧急</option></select>
+            <button class="primary-btn full" id="addTask">添加到计划 <span>＋</span></button>
+            <div class="tip-box">✦ 小提示：将大任务拆分成 30–60 分钟可以完成的小步骤，更容易开始。</div>
+          </div>
+          <div class="panel tasks-panel"><div class="result-head"><div><div class="eyebrow">MY CHECKLIST</div><h3>今日行动清单</h3></div><span class="task-count" id="taskCount">0 项任务</span></div><div class="task-progress"><div><span id="taskProgressText">完成 0%</span><b id="taskProgressNum">0/0</b></div><div class="progress-line"><span id="taskProgressBar"></span></div></div><div id="taskList" class="task-list empty-state"><div class="empty-icon">◷</div><b>计划从第一步开始</b><p>添加一个目标，建立自己的行动清单。</p></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-quiz">
+        <div class="page-intro"><div class="eyebrow">05 / DISCOVER YOURSELF</div><h1>趣味测试</h1><p>用几个轻松的问题，发现你的创作偏好。结果仅供自我探索与娱乐。</p></div>
+        <div class="quiz-wrap panel" id="quizWrap"><div class="quiz-top"><span class="eyebrow">CREATIVITY PROFILE</span><span class="quiz-step" id="quizStep">01 / 05</span></div><div class="quiz-progress"><span id="quizBar"></span></div><div id="quizContent"><div class="quiz-symbol">◎</div><h2>你的灵感风格是什么？</h2><p>回答 5 个小问题，看看你更接近哪一种创作风格。</p><button class="primary-btn" id="startQuiz">开始测试 <span>→</span></button></div></div>
+      </section>
+
+      <section class="page" id="page-library">
+        <div class="page-intro"><div class="eyebrow">06 / MY COLLECTION</div><h1>我的创作</h1><p>收藏每一个值得留下的想法，随时回来继续完善。</p></div>
+        <div class="library-toolbar"><div class="filter-tabs"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="idea">灵感</button><button class="filter" data-filter="writing">文案</button></div><span class="muted" id="libraryCount">0 份作品</span></div>
+        <div class="library-grid" id="libraryGrid"><div class="empty-state library-empty"><div class="empty-icon">▣</div><b>这里还空空的</b><p>生成灵感或文案后，点击保存即可收藏。</p></div></div>
+      </section>
+
+      <footer class="footer"><span>✦ 灵感工坊</span><span>让想法发生 · LOCAL DEMO</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
